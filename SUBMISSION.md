@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Suyash Mishra
-**Institution & Roll Identifier:** [Vellore Institute of Technology | 23BAI10725]
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10725
 **GitHub Repository Link:** https://github.com/Harshgup16/yubi-suyash.git
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Target Commit Hash:** 6f870dec936b9932de8da28cc71572e71574632a
 
 ## 1. Problem Definition
 Autonomous voice agents handling 100,000 daily FinTech lending and collections calls create severe regulatory exposure: undisclosed fees, misleading APR claims, out-of-hours contact, harassment, and PII/OTP leaks. Auditing 100k calls/day purely via synchronous LLMs is cost-prohibitive and non-deterministic, whereas pure regex misses semantic deception and fails when ASR or speaker attribution errs. VoiceGuard separates deterministic safety enforcement from probabilistic semantic auditing, ensuring that LLM availability never becomes a prerequisite for executing core compliance invariants.
